@@ -68,7 +68,7 @@ public class InvisivelKit extends Kit {
         if (event.isSneaking() && player.getInventory().contains(Material.SNOW_BALL)) {
             if (!inCooldown(player)) {
                 player.addPotionEffect(new org.bukkit.potion.PotionEffect(
-                    org.bukkit.potion.PotionEffectType.INVISIBILITY, 100, 0)); // 5 segundos
+                    org.bukkit.potion.PotionEffectType.INVISIBILITY, 100, 0)); 
                 player.sendMessage("§a§lINVISIVEL! §aVocê ficou invisível!");
             }
         }
@@ -91,3 +91,4 @@ public class InvisivelKit extends Kit {
         }
     }
 }
+
