@@ -1,0 +1,27 @@
+name: HardcoreGames
+main: me.pedro.cubeplugins.Main
+author: PxxdroBits
+version: 1.0.0
+api-version: 1.8
+
+commands:
+  crash:
+    description: Crasha o Minecraft de um jogador.
+    usage: /crash [jogador]
+    permission: hg.crash
+  gm:
+    description: Altera o modo de jogo de um jogador.
+    usage: /gm <modo> [jogador]
+    permission: hg.gamemode
+    aliases: [gamemode]
+  feast:
+    description: Teleporta para o feast ou aponta a bússola.
+    usage: /feast
+  arena:
+    description: Cria arenas para o HG.
+    usage: /arena <pequena|media|grande|extrema>
+    permission: hg.arena
+  iniciar:
+    description: Inicia o jogo de Hardcore Games.
+    usage: /iniciar
+    permission: hg.iniciar
